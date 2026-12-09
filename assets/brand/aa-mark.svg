@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Azizbek Abdalimov AA monogram</title>
+  <desc id="desc">Two interlocking architectural letter A forms in violet, cyan and mint on a midnight background.</desc>
+  <defs>
+    <linearGradient id="frame" x1="20" y1="18" x2="236" y2="238" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9575FF"/>
+      <stop offset="0.53" stop-color="#45C8E8"/>
+      <stop offset="1" stop-color="#55C99B"/>
+    </linearGradient>
+    <radialGradient id="bg" cx="50%" cy="42%" r="72%">
+      <stop stop-color="#1C2940"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#bg)" stroke="#2B3A54" stroke-width="4"/>
+  <path d="M45 188 99 63h22l54 125h-27l-12-30H83l-12 30H45Zm48-55h33l-16-42-17 42Z" fill="#9575FF"/>
+  <path d="M93 188 147 63h22l42 97-18 20-13-22h-49l-12 30H93Zm48-55h29l-14-42-15 42Z" fill="#45C8E8" fill-opacity=".92"/>
+  <path d="M59 205h138" stroke="url(#frame)" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="39" cy="128" r="5" fill="#9575FF"/>
+  <circle cx="217" cy="128" r="5" fill="#45C8E8"/>
+  <circle cx="128" cy="36" r="5" fill="#55C99B"/>
+</svg>

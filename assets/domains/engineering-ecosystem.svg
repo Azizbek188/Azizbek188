@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Azizbek Abdalimov engineering ecosystem</title>
+  <desc id="desc">Three connected engineering domains: AI engineering in violet, web engineering in cyan, and mobile engineering in mint.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset=".5" stop-color="#101827"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="core" x1="510" y1="140" x2="690" y2="310" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9575FF"/>
+      <stop offset=".5" stop-color="#45C8E8"/>
+      <stop offset="1" stop-color="#55C99B"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <g fill="none" stroke="#2B3A54" stroke-width="1" opacity=".45">
+    <path d="M40 84h1120M40 210h1120M40 336h1120"/>
+    <path d="M120 40v340M400 40v340M600 40v340M800 40v340M1080 40v340"/>
+  </g>
+  <path d="M348 210h166M686 210h166" stroke="#2B3A54" stroke-width="3" stroke-dasharray="8 10"/>
+  <path d="M348 210h166" stroke="#9575FF" stroke-width="2" opacity=".75"/>
+  <path d="M686 210h166" stroke="#45C8E8" stroke-width="2" opacity=".75"/>
+  <path d="M600 292v58" stroke="#55C99B" stroke-width="2" opacity=".8"/>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <rect x="55" y="72" width="292" height="276" rx="24" fill="#141F33" stroke="#503F91" stroke-width="2"/>
+    <text x="84" y="118" fill="#9575FF" font-size="15" font-weight="700" letter-spacing="2">AI / VIOLET</text>
+    <text x="84" y="158" fill="#F4F7FB" font-size="27" font-weight="700">AI Engineering</text>
+    <text x="84" y="198" fill="#A9B6C8" font-size="17">OpenAI &amp; Gemini APIs</text>
+    <text x="84" y="230" fill="#A9B6C8" font-size="17">LangGraph workflows</text>
+    <text x="84" y="262" fill="#A9B6C8" font-size="17">Human-in-the-Loop</text>
+    <g fill="#9575FF"><circle cx="91" cy="308" r="7"/><circle cx="131" cy="308" r="7"/><circle cx="171" cy="308" r="7"/></g>
+    <path d="M91 308h80" stroke="#9575FF" stroke-width="2" opacity=".55"/>
+
+    <rect x="853" y="72" width="292" height="276" rx="24" fill="#141F33" stroke="#286F88" stroke-width="2"/>
+    <text x="882" y="118" fill="#45C8E8" font-size="15" font-weight="700" letter-spacing="2">WEB / CYAN</text>
+    <text x="882" y="158" fill="#F4F7FB" font-size="27" font-weight="700">Web Engineering</text>
+    <text x="882" y="198" fill="#A9B6C8" font-size="17">Full-stack products</text>
+    <text x="882" y="230" fill="#A9B6C8" font-size="17">APIs &amp; databases</text>
+    <text x="882" y="262" fill="#A9B6C8" font-size="17">Auth &amp; authorization</text>
+    <g fill="#45C8E8"><rect x="882" y="301" width="14" height="14" rx="3"/><rect x="922" y="301" width="14" height="14" rx="3"/><rect x="962" y="301" width="14" height="14" rx="3"/></g>
+    <path d="M896 308h66" stroke="#45C8E8" stroke-width="2" opacity=".55"/>
+
+    <circle cx="600" cy="210" r="88" fill="#121D30" stroke="url(#core)" stroke-width="3"/>
+    <circle cx="600" cy="210" r="64" fill="none" stroke="#2B3A54" stroke-width="1" stroke-dasharray="4 8"/>
+    <text x="600" y="210" fill="#F4F7FB" font-size="38" font-weight="800" text-anchor="middle" dominant-baseline="middle">AA</text>
+    <text x="600" y="250" fill="#A9B6C8" font-size="13" font-weight="700" letter-spacing="2" text-anchor="middle">PRODUCT CORE</text>
+
+    <rect x="430" y="324" width="340" height="66" rx="20" fill="#14233A" stroke="#397F67" stroke-width="2"/>
+    <text x="456" y="350" fill="#55C99B" font-size="14" font-weight="700" letter-spacing="2">MOBILE / MINT</text>
+    <text x="456" y="376" fill="#F4F7FB" font-size="17" font-weight="600">Kotlin · Compose · Room · API-connected Android</text>
+  </g>
+  <g filter="url(#glow)">
+    <circle cx="514" cy="210" r="4" fill="#9575FF"/>
+    <circle cx="686" cy="210" r="4" fill="#45C8E8"/>
+    <circle cx="600" cy="298" r="4" fill="#55C99B"/>
+  </g>
+</svg>

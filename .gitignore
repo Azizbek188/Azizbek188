@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+
+# Local QA render artifacts are retained for review but should not be published.
+design/
+tools/
+QA/

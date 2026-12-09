@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">AI-Agent prototype human approval flow</title>
+  <desc id="desc">A conceptual flow from request to model routing, proposed action, human approval, and bounded execution.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset=".5" stop-color="#151D32"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="line" x1="120" y1="0" x2="1080" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#45C8E8"/><stop offset=".5" stop-color="#9575FF"/><stop offset="1" stop-color="#55C99B"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#60708A"/></marker>
+  </defs>
+  <rect width="1200" height="500" rx="28" fill="url(#bg)"/>
+  <text x="60" y="68" fill="#9575FF" font-family="Inter, Segoe UI, Arial" font-size="15" font-weight="700" letter-spacing="2">PROTOTYPE / CURRENTLY BUILDING</text>
+  <text x="60" y="111" fill="#F4F7FB" font-family="Inter, Segoe UI, Arial" font-size="32" font-weight="750">Human approval stays in the system</text>
+  <text x="60" y="142" fill="#A9B6C8" font-family="Inter, Segoe UI, Arial" font-size="17">Original public-safe concept diagram — not a production architecture claim.</text>
+  <path d="M133 286h188M371 286h188M609 286h188M847 286h188" stroke="#60708A" stroke-width="2" marker-end="url(#arrow)"/>
+  <g font-family="Inter, Segoe UI, Arial">
+    <g><rect x="52" y="215" width="180" height="142" rx="20" fill="#142338" stroke="#286F88" stroke-width="2"/><text x="78" y="252" fill="#45C8E8" font-size="13" font-weight="700" letter-spacing="1.5">01 / REQUEST</text><text x="78" y="292" fill="#F4F7FB" font-size="21" font-weight="700">Intent enters</text><text x="78" y="322" fill="#A9B6C8" font-size="15">bounded context</text></g>
+    <g><rect x="290" y="215" width="180" height="142" rx="20" fill="#171F38" stroke="#503F91" stroke-width="2"/><text x="316" y="252" fill="#9575FF" font-size="13" font-weight="700" letter-spacing="1.5">02 / ROUTE</text><text x="316" y="292" fill="#F4F7FB" font-size="21" font-weight="700">Model routing</text><text x="316" y="322" fill="#A9B6C8" font-size="15">task-aware choice</text></g>
+    <g><rect x="528" y="215" width="180" height="142" rx="20" fill="#171F38" stroke="#503F91" stroke-width="2"/><text x="554" y="252" fill="#9575FF" font-size="13" font-weight="700" letter-spacing="1.5">03 / DRAFT</text><text x="554" y="292" fill="#F4F7FB" font-size="21" font-weight="700">Proposed action</text><text x="554" y="322" fill="#A9B6C8" font-size="15">not yet executed</text></g>
+    <g><rect x="766" y="197" width="180" height="178" rx="22" fill="#1A2A35" stroke="#55C99B" stroke-width="3"/><text x="792" y="238" fill="#55C99B" font-size="13" font-weight="700" letter-spacing="1.5">04 / HUMAN GATE</text><text x="792" y="280" fill="#F4F7FB" font-size="21" font-weight="700">Approve</text><text x="792" y="309" fill="#F4F7FB" font-size="21" font-weight="700">or reject</text><text x="792" y="342" fill="#A9B6C8" font-size="15">explicit authority</text></g>
+    <g><rect x="1004" y="215" width="144" height="142" rx="20" fill="#142A2A" stroke="#397F67" stroke-width="2"/><text x="1027" y="252" fill="#55C99B" font-size="13" font-weight="700" letter-spacing="1.5">05 / RESULT</text><text x="1027" y="292" fill="#F4F7FB" font-size="19" font-weight="700">Bounded</text><text x="1027" y="318" fill="#F4F7FB" font-size="19" font-weight="700">execution</text></g>
+  </g>
+  <rect x="52" y="421" width="1096" height="3" rx="2" fill="url(#line)" opacity=".8"/>
+</svg>

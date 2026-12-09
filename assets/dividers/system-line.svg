@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36" role="img" aria-label="Decorative Midnight AI section divider">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#9575FF" stop-opacity="0"/><stop offset=".25" stop-color="#9575FF"/><stop offset=".5" stop-color="#45C8E8"/><stop offset=".75" stop-color="#55C99B"/><stop offset="1" stop-color="#55C99B" stop-opacity="0"/></linearGradient></defs>
+  <path d="M0 18h1200" stroke="#2B3A54"/>
+  <path d="M180 18h840" stroke="url(#g)" stroke-width="2"/>
+  <circle cx="600" cy="18" r="5" fill="#45C8E8"/>
+</svg>
